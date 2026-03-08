@@ -19,7 +19,7 @@ This wiki contains documentation, guides, and troubleshooting steps to help you 
 ## Screenshot Feature
 
 - [How to Take Screenshots](How-to-Take-Screenshots)
-- [Screen Recording Permission Guide](Screen-Recording-Permission-Guide)
+- [Screen Recording Permission Guide](Screen-Recording-Permission-Guide-(macOS))
 
 ---
 
