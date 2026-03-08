@@ -6,7 +6,6 @@ Nicasa is available for macOS.
 
 You can download the latest version from:
 
-- GitHub Releases
 - Mac App Store
 
 ## Installation
